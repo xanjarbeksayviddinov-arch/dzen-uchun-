@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="800" viewBox="0 0 760 800" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="760" height="800" fill="#f8fafc"/>
+
+  <!-- title -->
+  <text x="380" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#0f172a">Avtomatik zaxira ulash (ATS) sxemasi</text>
+  <text x="380" y="66" text-anchor="middle" font-size="14" fill="#64748b">Bir chiziqli (single-line) tarmoq sxemasi</text>
+
+  <!-- connectors (drawn first so boxes sit on top) -->
+  <!-- source -> avtomat -->
+  <line x1="190" y1="170" x2="190" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="570" y1="170" x2="570" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <!-- avtomat -> bus -->
+  <line x1="190" y1="310" x2="190" y2="360" stroke="#334155" stroke-width="3"/>
+  <line x1="570" y1="310" x2="570" y2="360" stroke="#334155" stroke-width="3"/>
+  <!-- horizontal bus -->
+  <line x1="188.5" y1="360" x2="571.5" y2="360" stroke="#334155" stroke-width="3"/>
+  <circle cx="380" cy="360" r="5" fill="#334155"/>
+  <!-- bus -> kontaktor -->
+  <line x1="380" y1="360" x2="380" y2="400" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <!-- kontaktor -> rele -->
+  <line x1="380" y1="480" x2="380" y2="540" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <!-- rele -> yuk -->
+  <line x1="380" y1="620" x2="380" y2="680" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- ASOSIY MANBA -->
+  <rect x="80" y="90" width="220" height="80" rx="12" fill="#2563eb" filter="url(#shadow)"/>
+  <text x="190" y="124" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">ASOSIY MANBA</text>
+  <text x="190" y="148" text-anchor="middle" font-size="15" fill="#dbeafe">(380 V)</text>
+
+  <!-- ZAXIRA MANBA -->
+  <rect x="460" y="90" width="220" height="80" rx="12" fill="#ea580c" filter="url(#shadow)"/>
+  <text x="570" y="124" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">ZAXIRA MANBA</text>
+  <text x="570" y="148" text-anchor="middle" font-size="15" fill="#ffedd5">(Generator)</text>
+
+  <!-- AVTOMAT Q1 -->
+  <rect x="80" y="230" width="220" height="80" rx="12" fill="#0891b2" filter="url(#shadow)"/>
+  <text x="190" y="278" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">AVTOMAT Q1</text>
+
+  <!-- AVTOMAT Q2 -->
+  <rect x="460" y="230" width="220" height="80" rx="12" fill="#0891b2" filter="url(#shadow)"/>
+  <text x="570" y="278" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">AVTOMAT Q2</text>
+
+  <!-- KONTAKTOR -->
+  <rect x="250" y="400" width="260" height="80" rx="12" fill="#7c3aed" filter="url(#shadow)"/>
+  <text x="380" y="448" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">KONTAKTOR</text>
+
+  <!-- BOSHQARUV RELESI -->
+  <rect x="250" y="540" width="260" height="80" rx="12" fill="#4f46e5" filter="url(#shadow)"/>
+  <text x="380" y="588" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">BOSHQARUV RELESI</text>
+
+  <!-- YUK -->
+  <rect x="250" y="680" width="260" height="80" rx="12" fill="#16a34a" filter="url(#shadow)"/>
+  <text x="380" y="728" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">YUK</text>
+</svg>
